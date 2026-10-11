@@ -4,6 +4,8 @@ yt-dlp
 pandas
 numpy
 faster-whisper
+# faster-whisper 1.2.x passes `metadata_errors` to av.open(); PyAV 19 removed it
+av<19
 
 # NLP Libraries
 textblob
